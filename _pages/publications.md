@@ -19,8 +19,8 @@ publication_list: true
   Keep the HTML in this file unindented - Kramdown treats four leading spaces
   as a code block, even when the indentation comes from a Liquid tag.
 {% endcomment %}
-{% assign venue_types = "conference,journal,workshop" | split: "," %}
-{% assign venue_labels = "Conference papers,Journal papers,Workshop papers" | split: "," %}
+{% assign venue_types = "conference,journal,workshop,preprint" | split: "," %}
+{% assign venue_labels = "Conference papers,Journal papers,Workshop papers,Preprints" | split: "," %}
 
 {% for venue_type in venue_types %}
 {% assign papers = site.publications | where: "venue_type", venue_type | sort: "date" | reverse %}
