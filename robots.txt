@@ -12,7 +12,14 @@ layout: none
 # say so themselves with `noindex` (see _includes/seo.html) rather than being
 # listed here - robots.txt is public, so naming an unannounced path here is
 # how people find it.
+#
+# The exception is the matcha tier list, a separate repo served under this
+# domain: its page can be listed, but not its photos or raw data. Crawlers only
+# read robots.txt at the root, so its rules have to live here. They come before
+# `Allow` because some crawlers stop at the first rule that matches.
 User-agent: *
+Disallow: /isasmatcharatings/images/
+Disallow: /isasmatcharatings/data/
 Allow: /
 
 Sitemap: {{ site.url }}{{ site.baseurl }}/sitemap.xml
