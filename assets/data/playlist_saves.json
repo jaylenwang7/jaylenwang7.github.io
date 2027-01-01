@@ -1,12 +1,8 @@
 {
-  "saves": 12755,
+  "saves": 12760,
   "playlist_name": "so you like the dress by dijon?",
-  "last_updated": "today at 11:48pm EST",
+  "last_updated": "today at 12:04am EST",
   "history": [
-    {
-      "date": "2026-12-23",
-      "saves": 12725
-    },
     {
       "date": "2026-12-24",
       "saves": 12736
@@ -30,6 +26,10 @@
     {
       "date": "2026-12-30",
       "saves": 12755
+    },
+    {
+      "date": "2027-01-01",
+      "saves": 12760
     }
   ]
 }
